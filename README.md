@@ -60,9 +60,24 @@ Hi, I'm **Ziming Gao**, an undergraduate studying automation. I enjoy tinkering 
 | 时间序列 | [PEMFC Prognostics](https://github.com/imsquner/the-prediction-of-pemfc-s-soh-rul) | 电堆电压预测及健康状态与剩余寿命估计 | <img src="./images/star-the-prediction-of-pemfc-s-soh-rul.svg" width="48" alt="Stars" /> |
 | 开发工具 | [MYcline](https://github.com/imsquner/MYcline) | 探索用对话反馈迭代编程提示词 | <img src="./images/star-MYcline.svg" width="48" alt="Stars" /> |
 
-| [三维漫游](https://github.com/imsquner/3dgs-reconstruction) | [仓储仿真](https://github.com/imsquner/aic-ros2-mobile-manipulation) | [工业测温](https://github.com/imsquner/cimc-2026-industrial-embedded) |
-| :---: | :---: | :---: |
-| ![3DGS](https://raw.githubusercontent.com/imsquner/3dgs-reconstruction/HEAD/docs/media/replica-office0-cover.jpg) | ![ROS 2](https://raw.githubusercontent.com/imsquner/aic-ros2-mobile-manipulation/HEAD/docs/assets/readme/world2-scene.png) | ![CIMC](https://raw.githubusercontent.com/imsquner/cimc-2026-industrial-embedded/HEAD/docs/images/system-overview.png) |
+<table>
+  <tr>
+    <th width="50%"><a href="https://github.com/imsquner/3dgs-reconstruction">三维漫游</a></th>
+    <th width="50%"><a href="https://github.com/imsquner/aic-ros2-mobile-manipulation">仓储仿真</a></th>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><a href="https://raw.githubusercontent.com/imsquner/3dgs-reconstruction/HEAD/docs/media/replica-office0-cover.jpg"><img src="https://raw.githubusercontent.com/imsquner/3dgs-reconstruction/HEAD/docs/media/replica-office0-cover.jpg" width="100%" alt="三维漫游"/></a></td>
+    <td width="50%" align="center"><a href="https://raw.githubusercontent.com/imsquner/aic-ros2-mobile-manipulation/HEAD/docs/assets/readme/aic-method.png"><img src="https://raw.githubusercontent.com/imsquner/aic-ros2-mobile-manipulation/HEAD/docs/assets/readme/aic-method.png" width="100%" alt="仓储仿真"/></a></td>
+  </tr>
+  <tr>
+    <th width="50%"><a href="https://github.com/imsquner/cimc-2026-industrial-embedded">工业测温</a></th>
+    <th width="50%"><a href="https://github.com/imsquner/the-prediction-of-pemfc-s-soh-rul">燃料电池寿命预测</a></th>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><a href="https://raw.githubusercontent.com/imsquner/cimc-2026-industrial-embedded/HEAD/docs/images/cimc-method.png"><img src="https://raw.githubusercontent.com/imsquner/cimc-2026-industrial-embedded/HEAD/docs/images/cimc-method.png" width="100%" alt="工业测温"/></a></td>
+    <td width="50%" align="center"><a href="https://raw.githubusercontent.com/imsquner/the-prediction-of-pemfc-s-soh-rul/HEAD/docs/images/pemfc-method.png"><img src="https://raw.githubusercontent.com/imsquner/the-prediction-of-pemfc-s-soh-rul/HEAD/docs/images/pemfc-method.png" width="100%" alt="燃料电池寿命预测"/></a></td>
+  </tr>
+</table>
 
 ## 🧰 Tech Stack
 
