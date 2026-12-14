@@ -2,7 +2,7 @@
 
 # 👋 Hi there, I'm Ziming Gao
 
-<img src="./assets/title.svg" width="720" alt="Robotics · Embedded systems · 3D vision" />
+<img src="./assets/title.svg" width="720" alt="Studying automation · Exploring robotics, vision and AI" />
 <img src="./assets/divider.svg" width="100%" alt="" />
 
 </div>
@@ -13,15 +13,13 @@
 
 ## 关于我 / About Me
 
-我是 **高子明 · imsquner**，自动化专业，关注 **嵌入式系统、机器人与三维视觉**。
+你好，我是**高子明**，一名**自动化专业的本科生**。
 
-我喜欢把想法做成能演示的系统。从 **RGB-D 房间重建**、**移动机械臂抓取**，到和队友一起完成的 **三板工业测温系统**，我会用场景漫游、落点核验和实物测试展示结果。
+我喜欢折腾软硬件，对机器人、计算机视觉和人工智能都挺好奇。现在还在边学边试，想通过动手做项目，慢慢找到自己最想深入的方向。
 
-I build embedded devices, simulate mobile robots and reconstruct 3D scenes from RGB-D images.
+这里记录了一些学习心得、做过的项目和有趣的尝试。
 
-- 🤖 机器人 · ROS 2 与移动操作
-- 🔌 嵌入式 · 传感器采集与通信
-- 🔬 数据建模 · 燃料电池寿命预测
+Hi, I'm **Ziming Gao**, an undergraduate studying automation. I enjoy tinkering with hardware and software. I'm exploring robotics, computer vision, and AI through small projects and sharing what I learn along the way.
 
 </td>
 <td width="44%" valign="middle">
@@ -33,7 +31,7 @@ I build embedded devices, simulate mobile robots and reconstruct 3D scenes from 
 ## 🤗 Welcome
 
 <p align="center">
-<a href="https://github.com/imsquner?tab=repositories"><img src="./images/welcome.svg" width="570" alt="imsquner · Public repositories · Followers · Stars · WHUT" /></a>
+<a href="https://github.com/imsquner?tab=repositories"><img src="./images/welcome.svg" width="456" alt="imsquner · Public repositories · Followers · Stars" /></a>
 <img src="https://komarev.com/ghpvc/?username=imsquner&amp;style=flat-square&amp;color=8957e5" alt="Profile views">
 </p>
 
@@ -97,4 +95,4 @@ I build embedded devices, simulate mobile robots and reconstruct 3D scenes from 
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
-<p align="center"><i>Build the circuit. Run the robot. Check the result.</i></p>
+<p align="center"><i>🌱 Always learning, always exploring.</i></p>

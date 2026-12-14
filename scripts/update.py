@@ -78,7 +78,7 @@ def badge(label,value,color):
 followers=json.loads(get('https://api.github.com/users/imsquner'))['followers']
 x=0
 body=''
-for key,val,color in [('Author','imsquner','#cf4335'),('Repos',len(repos)+1,'#1966ce'),('Followers',followers,'#238636'),('Stars',sum(r['stargazers_count'] for r in repos),'#946200'),('School','WHUT','#4657ae')]:
+for key,val,color in [('Author','imsquner','#cf4335'),('Repos',len(repos)+1,'#1966ce'),('Followers',followers,'#238636'),('Stars',sum(r['stargazers_count'] for r in repos),'#946200')]:
     width,item=badge(key,val,color)
     body+=f'<g transform="translate({x} 0)">{item}</g>'
     x+=width+5
@@ -153,4 +153,4 @@ for i,label in enumerate(['Hardware  2','Robotics  1','3D Vision  1','ML  1','To
     body+=txt(26+i*166,285,label,['#56d364','#58a6ff','#d2a8ff','#ffbd5c','#ff7b72'][i])
 svg('details',880,310,body)
 with p.open('a',encoding='utf8') as f:
-    f.write('\n<img src="./assets/divider.svg" width="100%" alt="" />\n\n<p align="center"><i>Build the circuit. Run the robot. Check the result.</i></p>\n')
+    f.write('\n<img src="./assets/divider.svg" width="100%" alt="" />\n\n<p align="center"><i>🌱 Always learning, always exploring.</i></p>\n')
