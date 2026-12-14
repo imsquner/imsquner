@@ -66,7 +66,7 @@ Hi, I'm **Ziming Gao**, an undergraduate studying automation. I enjoy tinkering 
     <th width="50%"><a href="https://github.com/imsquner/aic-ros2-mobile-manipulation">仓储仿真</a></th>
   </tr>
   <tr>
-    <td width="50%" align="center"><a href="https://raw.githubusercontent.com/imsquner/3dgs-reconstruction/HEAD/docs/media/replica-office0-cover.jpg"><img src="https://raw.githubusercontent.com/imsquner/3dgs-reconstruction/HEAD/docs/media/replica-office0-cover.jpg" width="100%" alt="三维漫游"/></a></td>
+    <td width="50%" align="center"><a href="https://raw.githubusercontent.com/imsquner/3dgs-reconstruction/HEAD/docs/media/3dgs-method.png"><img src="https://raw.githubusercontent.com/imsquner/3dgs-reconstruction/HEAD/docs/media/3dgs-method.png" width="100%" alt="三维漫游"/></a></td>
     <td width="50%" align="center"><a href="https://raw.githubusercontent.com/imsquner/aic-ros2-mobile-manipulation/HEAD/docs/assets/readme/aic-method.png"><img src="https://raw.githubusercontent.com/imsquner/aic-ros2-mobile-manipulation/HEAD/docs/assets/readme/aic-method.png" width="100%" alt="仓储仿真"/></a></td>
   </tr>
   <tr>
