@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 304" font-family="monospace" font-size="16" fill="#c9d1d9">
+<rect width="400" height="304" rx="14" fill="#0d1117"/><rect x="1" y="1" width="398" height="302" rx="14" fill="none" stroke="#30363d"/>
+<circle cx="22" cy="23" r="6" fill="#ff7b72"/><circle cx="42" cy="23" r="6" fill="#d29922"/><circle cx="62" cy="23" r="6" fill="#3fb950"/><text x="105" y="29" fill="#8b949e">imsquner@lab ~</text><path stroke="#30363d" d="M0 46H400"/>
+<text x="22" y="82" fill="#79c0ff">$ ./run_demo</text>
+<g><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.1;.97;1" dur="9s" repeatCount="indefinite"/>
+<text x="22" y="121"><tspan fill="#7ee787">[ok]</tspan> read PT100 sensor</text>
+<g><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;.2;.25;1" dur="9s" repeatCount="indefinite"/>
+<text x="22" y="158"><tspan fill="#7ee787">[ok]</tspan> reconstruct RGB-D scene</text>
+<g><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;.35;.4;1" dur="9s" repeatCount="indefinite"/>
+<text x="22" y="195"><tspan fill="#7ee787">[ok]</tspan> simulate pick and place</text><text x="22" y="235" fill="#d2a8ff">3 projects loaded.</text></g></g></g>
+<text x="22" y="275" fill="#79c0ff">$</text><rect x="42" y="260" width="10" height="18" fill="#58a6ff"><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></rect></svg>
