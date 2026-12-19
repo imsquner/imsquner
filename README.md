@@ -103,10 +103,10 @@ Hi, I'm **Ziming Gao**, an undergraduate studying automation. I enjoy tinkering 
 
 <!-- recent -->
 
+- 2026-12-19 · [robot-neural-control-review](https://github.com/imsquner/robot-neural-control-review)
 - 2026-12-14 · [3dgs-reconstruction](https://github.com/imsquner/3dgs-reconstruction)
 - 2026-12-14 · [cimc-2026-industrial-embedded](https://github.com/imsquner/cimc-2026-industrial-embedded)
 - 2026-12-14 · [aic-ros2-mobile-manipulation](https://github.com/imsquner/aic-ros2-mobile-manipulation)
-- 2026-12-14 · [the-prediction-of-pemfc-s-soh-rul](https://github.com/imsquner/the-prediction-of-pemfc-s-soh-rul)
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
